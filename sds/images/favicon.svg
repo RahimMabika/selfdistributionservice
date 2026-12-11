@@ -2,11 +2,11 @@
   <defs>
     <mask id="arc-ext">
       <circle cx="32" cy="32" r="28" fill="#fff"/>
-      <circle cx="35.04" cy="30.52" r="26.98" fill="#000"/>
+      <circle cx="36.21" cy="29.95" r="26.68" fill="#000"/>
     </mask>
     <mask id="arc-int">
       <circle cx="32" cy="32" r="22" fill="#fff"/>
-      <circle cx="29.11" cy="33.05" r="22.08" fill="#000"/>
+      <circle cx="27.48" cy="33.65" r="22.31" fill="#000"/>
     </mask>
   </defs>
   <circle cx="32" cy="32" r="32" fill="#fff"/>
